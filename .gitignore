@@ -1,0 +1,11 @@
+node_modules/
+client/dist/
+
+# Veritabanı, yedekler ve yönetici giriş bilgisi (sunucuda ayrı tutulur)
+server/data/
+.env
+
+# İndirme önbelleği (81 MB ham HTML; uygulama kullanmaz, yeniden üretilebilir)
+risale_kutuphanesi/_ham/
+__pycache__/
+*.log

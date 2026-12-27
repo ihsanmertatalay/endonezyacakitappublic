@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fbfaf7" />
+    <meta name="description" content="Koleksi Risalah Nur karya Badiuzzaman Said Nursi: terjemahan bahasa Indonesia beserta teks asli bahasa Turki" />
+    <!-- ?v=1: logo değişirse tarayıcılar ve arama motorları eski ikonu önbellekten göstermesin diye
+         sayı artırılır (bkz. server/lib/seo.js). -->
+    <link rel="icon" href="/favicon.ico?v=1" sizes="any" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=1" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png?v=1" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=1" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=1" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=1" />
+    <link rel="manifest" href="/site.webmanifest?v=1" />
+    <title>Koleksi Risalah Nur</title>
+    <style>
+      /* Sunucunun arama motorları için yazdığı düz içerik (bkz. server/lib/seo.js).
+         JavaScript açıksa gizlenir; React aynı içeriği kendisi çizer. */
+      .js .ssr { display: none; }
+      .ssr { max-width: 46rem; margin: 0 auto; padding: 24px 18px; line-height: 1.6; }
+    </style>
+    <script>
+      document.documentElement.classList.add('js');
+      // Tema, sayfa çizilmeden önce uygulanır (parlama olmasın).
+      try {
+        var s = JSON.parse(localStorage.getItem('kitaplik:ayarlar') || '{}');
+        document.documentElement.dataset.theme = s.theme || 'light';
+        document.documentElement.lang = s.ui === 'tr' ? 'tr' : 'id';
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,49 @@
+{
+  "name": "endonezyacakitappublic",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Türkçe - Endonezyaca yan yana kitap okuma sitesi (React + Node.js)",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n sunucu,arayuz -c green,cyan \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "node --disable-warning=ExperimentalWarning --watch server/index.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "seed": "node --disable-warning=ExperimentalWarning server/seed.js",
+    "ceviri-aktar": "node --disable-warning=ExperimentalWarning server/import-translations.js",
+    "kapak-aktar": "node --disable-warning=ExperimentalWarning server/import-covers.js",
+    "kitap-yenile": "node --disable-warning=ExperimentalWarning server/rebuild-books.js",
+    "yedek": "node --disable-warning=ExperimentalWarning server/backup.js",
+    "admin-sifre": "node --disable-warning=ExperimentalWarning server/reset-password.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/eb-garamond": "^5.3.1",
+    "@fontsource-variable/literata": "^5.3.0",
+    "@fontsource-variable/lora": "^5.3.1",
+    "@fontsource-variable/markazi-text": "^5.3.1",
+    "@fontsource-variable/noto-naskh-arabic": "^5.3.1",
+    "@fontsource-variable/noto-sans": "^5.3.1",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "@fontsource/amiri": "^5.3.1",
+    "@fontsource/lateef": "^5.3.1",
+    "@fontsource/scheherazade-new": "^5.3.0",
+    "compression": "^1.8.2",
+    "express": "^5.3.0",
+    "lucide-react": "^1.80.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^6.30.6",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@fontsource/philosopher": "^6.0.1",
+    "@fontsource/yeseva-one": "^6.0.1",
+    "@vitejs/plugin-react": "^6.3.0",
+    "concurrently": "^10.0.7",
+    "vite": "^8.3.8"
+  }
+}
